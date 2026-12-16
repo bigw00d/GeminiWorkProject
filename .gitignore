@@ -1,0 +1,35 @@
+# ============================================
+# GeminiWorkProject Git Ignore Rules
+# ============================================
+
+# ESP-IDF build outputs (念のため)
+**/build/
+**/sdkconfig.old
+
+# VSCode settings (必要に応じて)
+**/.vscode/
+
+# Logs
+logs/*
+!logs/.gitkeep
+!logs/SETUP_PROGRESS.md
+
+# Scripts の一時ファイル
+scripts/*.tmp
+
+# ESP-IDF 本体とツール（install_idf.ps1 で配置）
+esp-idf/
+esp-idf-tools/
+
+# esp_projects: 配下のプロジェクトは Git 管理対象外（フォルダ構造のみ維持）
+esp_projects/*
+!esp_projects/.gitkeep
+
+# personality_prototype
+node_modules/
+dist/
+bin/
+obj/
+out/
+resources/backend/
+logs/personality_data/
